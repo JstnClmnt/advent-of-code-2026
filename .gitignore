@@ -1,0 +1,24 @@
+# Virtual environment
+aoc_2026/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Advent of Code asks that puzzle inputs and puzzle text not be shared publicly
+input*.txt
+Day */*.md
+
+# Secrets (e.g. AoC session cookie)
+.env
+.aoc_session
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
